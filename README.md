@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github_banners/readme_banner_1600x400_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github_banners/readme_banner_1600x400_light.svg">
+    <img alt="SLM-skills" src="./assets/github_banners/readme_banner_1600x400_light.png" width="100%">
+  </picture>
+</p>
+
 # SLM-skills
 
 `SLM-skills` is a simple project for storing and publishing compact agent skills for small models, local models, and lightweight coding agents.
@@ -28,10 +36,18 @@ These skills are intentionally simple and compact, and the collection will grow 
 
 ## Current skills
 
-For now, these are the three initial skills and their expected repository paths:
+These are the skills in this repository and their expected repository paths:
 
 | Skill | Purpose | Link |
 | --- | --- | --- |
 | Micro-steps-planner | Plan a change or add a feature with small, clear steps | [`Micro-steps-planner/SKILL.md`](./Micro-steps-planner/SKILL.md) |
 | root-cause-investigator | Find the root cause of a bug or problem | [`root-cause-investigator/SKILL.md`](./root-cause-investigator/SKILL.md) |
 | Test-runner-analyzer | Analyze test runs and help investigate test failures | [`Test-runner-analyzer/SKILL.md`](./Test-runner-analyzer/SKILL.md) |
+| critical-self-review | Review AI output critically to catch lazy reasoning, unstated assumptions, and hidden complexity | [`critical-self-review/SKILL.md`](./critical-self-review/SKILL.md) |
+| codebase-reviewer-intent-alignment | Draw out the developer's intent for a codebase, then audit the code against that intent and write an improvement plan | [`codebase-reviewer-intent-alignment/SKILL.md`](./codebase-reviewer-intent-alignment/SKILL.md) |
+| repo-layered-documenter | Build layered, evidence-backed engineering documentation for an existing repository | [`repo-layered-documenter/SKILL.md`](./repo-layered-documenter/SKILL.md) |
+| module-documenter | Document one module in implementation-level depth, including its algorithms, data, flows, and tests | [`module-documenter/SKILL.md`](./module-documenter/SKILL.md) |
+
+## Banner
+
+The README banner is generated locally by [`assets/generator/generate_banner.py`](./assets/generator/generate_banner.py). See [`assets/generator/README.md`](./assets/generator/README.md) to rebuild it.

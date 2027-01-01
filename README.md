@@ -169,6 +169,8 @@ These are the skills in this repository and their expected repository paths:
 | codebase-reviewer-intent-alignment | Draw out the developer's intent for a codebase, then audit the code against that intent and write an improvement plan | [`codebase-reviewer-intent-alignment/SKILL.md`](./codebase-reviewer-intent-alignment/SKILL.md) |
 | repo-layered-documenter | Build layered, evidence-backed engineering documentation for an existing repository | [`repo-layered-documenter/SKILL.md`](./repo-layered-documenter/SKILL.md) |
 | module-documenter | Document one module in implementation-level depth, including its algorithms, data, flows, and tests | [`module-documenter/SKILL.md`](./module-documenter/SKILL.md) |
+| linkedin-content | Set a content strategy, then plan, draft, and review LinkedIn posts and carousels for any creator or topic | [`linkedin-content/SKILL.md`](./linkedin-content/SKILL.md) |
+| youtube-content | Generate and develop YouTube video ideas, titles, thumbnail concepts, hooks, and script outlines for any creator or topic | [`youtube-content/SKILL.md`](./youtube-content/SKILL.md) |
 
 ## Banner
 
